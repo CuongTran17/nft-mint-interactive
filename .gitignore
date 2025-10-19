@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment
+.env
+.env.local
+
+# Build
+dist/
+*.log
+
+# OS
+.DS_Store
+
+# Images (keep folder)
+images/*
+!images/.gitkeep
+
+# IDE
+.vscode/
+.idea/
